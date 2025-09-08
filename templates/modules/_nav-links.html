@@ -1,17 +1,17 @@
 {% with current_url_name=request.resolver_match.url_name %}
     <!-- Home Link -->
-    <a href="{% url "example_app:index" %}"
+    <a href="{% url "Home:homepage" %}"
     class="rounded-md px-3 py-2 text-sm font-medium 
-            {% if current_url_name == 'index' %}bg-primary-800 dark:bg-primary-700 text-white{% else %}text-primary-100 hover:bg-primary-600 hover:text-white{% endif %}"
-    {% if current_url_name == 'index' %}aria-current="page"{% endif %}>
-    Index
+            {% if current_url_name == 'homepage' %}bg-primary-800 dark:bg-primary-700 text-white{% else %}text-primary-100 hover:bg-primary-600 hover:text-white{% endif %}"
+    {% if current_url_name == 'homepage' %}aria-current="page"{% endif %}>
+    Homepage
     </a>
 
-    <a href="#"
+    <a href="{% url "Home:algorithms" %}"
     class="rounded-md px-3 py-2 text-sm font-medium 
-            {% if current_url_name == '#' %}bg-primary-800 dark:bg-primary-700 text-white{% else %}text-primary-100 hover:bg-primary-600 hover:text-white{% endif %}"
-    {% if current_url_name == '#' %}aria-current="page"{% endif %}>
-    #
+            {% if current_url_name == 'algorithms' %}bg-primary-800 dark:bg-primary-700 text-white{% else %}text-primary-100 hover:bg-primary-600 hover:text-white{% endif %}"
+    {% if current_url_name == 'algorithms' %}aria-current="page"{% endif %}>
+    Algorithms
     </a>
 
     <a href="#"

@@ -15,7 +15,7 @@ INSTALLED_APPS = [
     'tailwind',
     'theme',
 
-    'example_app',
+    'Home',
 ]
 
 TAILWIND_APP_NAME = 'theme'
